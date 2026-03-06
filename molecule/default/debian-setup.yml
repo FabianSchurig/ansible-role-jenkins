@@ -6,4 +6,4 @@
 - name: Set the java_packages variable.
   set_fact:
     java_packages:
-      - openjdk-17-jdk
+      - openjdk-21-jdk
